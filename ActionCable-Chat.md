@@ -24,8 +24,28 @@
  - [How to Deploy ActionCable and Rails 5 To Production](https://gorails.com/episodes/deploy-actioncable-and-rails-5) by GoRails
   + [demo app](http://actioncable-gorails.herokuapp.com/)
 
+```
+# DHH
+
+User                 Message                 Comment
+  name:string  --->    title:string    --->    content:string
+        |              content:string             ^
+        |                                         |
+        +-----------------------------------------+
+```
+
 - [Real-Time Rails: Implementing WebSockets in Rails 5 with Action Cable](https://blog.heroku.com/real_time_rails_implementing_websockets_in_rails_5_with_action_cable) by Heroku
   + [demo app](https://github.com/SophieDeBenedetto/action-cable-example)
+
+```
+# Heroku
+
+Chatroom                               Comment
+  content:string -------------------->   content:string
+        |                                      |
+        |            Message                   |
+        +---------->   content:string <--------+
+```
 
 ![](https://heroku-blog-files.s3.amazonaws.com/1462551364-http-protocol.png)
 ![](https://heroku-blog-files.s3.amazonaws.com/1462551384-websocket-protocol.png)
