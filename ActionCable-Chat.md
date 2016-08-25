@@ -41,8 +41,8 @@ User                 Message                 Comment
 # Heroku
 
 Chatroom                               Comment
-  content:string -------------------->   content:string
-        |                                      |
+  slug:string    -------------------->   content:string
+  topic:string                                 |
         |            Message                   |
         +---------->   content:string <--------+
 ```
