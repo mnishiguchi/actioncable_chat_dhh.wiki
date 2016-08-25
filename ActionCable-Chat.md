@@ -25,7 +25,7 @@
   + [demo app](http://actioncable-gorails.herokuapp.com/)
 
 - [Real-Time Rails: Implementing WebSockets in Rails 5 with Action Cable](https://blog.heroku.com/real_time_rails_implementing_websockets_in_rails_5_with_action_cable) by Heroku
-  + [demo app](https://github.com/SophieDeBenedetto/action-cable-example/tree/master/app)
+  + [demo app](https://github.com/SophieDeBenedetto/action-cable-example)
 
 ![](https://heroku-blog-files.s3.amazonaws.com/1462551364-http-protocol.png)
 ![](https://heroku-blog-files.s3.amazonaws.com/1462551384-websocket-protocol.png)
